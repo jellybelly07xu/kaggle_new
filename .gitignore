@@ -1,0 +1,14 @@
+# 数据集（大文件，不入库，云端另行下载）
+song-on-the-chart/*.csv
+
+# 工具/临时产物
+.screenshots/
+.trae/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# 系统垃圾文件
+Thumbs.db
+.DS_Store
+desktop.ini
